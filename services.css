@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  background-color: navy;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.nav-list {
+  list-style: none;
+}
+
+.nav_link {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  display: inline-block;
+}
+
+#nav-wrapper {
+  display: flex;
+  margin-top: 10px;
+}
+
+#logo {
+  width: 50px;
+  height: 50px;
+}
+
+#sign-up-btn {
+  background-color: white;
+  color: navy;
+  padding: 5px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+#bg-img {
+  background: url("../images/52539-bing-mountain-wallpaper.jpg");
+  height: 350px;
+  width: 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+
+#bg-text {
+  left: 20%;
+  position: absolute;
+  top: 0;
+  margin: 200px;
+  background: rgba(243, 233, 233, 0.501);
+}
+#icon-container {
+  background-color: green;
+}
+
+.phones {
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 2px 5px -1px,
+    rgba(0, 0, 0, 0.3) 0px 1px 3px 1px;
+  padding: 10px;
+}
+
+.card-btn {
+  background-color: navy;
+  color: white;
+  border-radius: 8px;
+  margin: 20px;
+  padding: 10px;
+}
+
+.allphones {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  gap: 8px;
+  border: none;
+}
+
+.allphones {
+}
+@media (min-width: 800px) {
+  .allphones {
+    justify-content: center;
+  }
+}
